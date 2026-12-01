@@ -3,3 +3,7 @@ uvicorn
 python-multipart
 pillow
 tensorflow[and-cuda]
+lime
+scikit-image
+scipy
+matplotlib
