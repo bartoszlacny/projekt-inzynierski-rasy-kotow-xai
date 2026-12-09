@@ -149,6 +149,10 @@
     margin: 8px 0 0 0;
 }
 
+.download_buttons {
+    flex-wrap: wrap;
+}
+
 @media (max-width: 820px) {
     .result_images {
         flex-direction: column;
