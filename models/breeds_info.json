@@ -374,6 +374,357 @@
           "url": "https://cfa.org/Breeds/"
         }
       ]
+    },
+    {
+      "id": "Oriental_Shorthair",
+      "name_en": "Oriental Shorthair",
+      "name_pl": "Kot orientalny krótkowłosy",
+      "similar_breeds": [
+        "Siamese",
+        "Balinese",
+        "Peterbald"
+      ],
+      "facts": [
+        "Kot orientalny krótkowłosy powstał na bazie kotów syjamskich, które krzyżowano m.in. z kotami abisyńskimi, rosyjskimi niebieskimi, brytyjskimi krótkowłosymi i domowymi. Celem było uzyskanie kota o syjamskiej sylwetce, ale w wielu innych barwach niż klasyczne colorpoint. Rasa została uznana przez CFA do konkurencji championatowej w 1977 roku.",
+        "Koty orientalne żyją zazwyczaj od 12 do 15 lat, choć wiele zależy od genetyki, diety i opieki weterynaryjnej.",
+        "Rasa występuje w ponad 300 odmianach umaszczenia i wzorów, co jest jednym z największych wyborów wśród wszystkich ras kotów. Dlatego bywa nazywana „kotem ornamentalnym” lub „tęczowym kotem”.",
+        "Charakterystyczną cechą są bardzo duże, szeroko rozstawione uszy, klinowata głowa, migdałowate oczy oraz smukła, muskularna sylwetka o delikatnych kościach. Oczy najczęściej mają zielony kolor, w przeciwieństwie do niebieskookich kotów syjamskich.",
+        "To jedna z najbardziej towarzyskich i „gadatliwych” ras. Koty orientalne chętnie komunikują się z opiekunami, domagają się uwagi i źle znoszą długotrwałą samotność.",
+        "Są bardzo aktywne, ciekawskie i inteligentne. Lubią wspinaczkę, zabawy z aportowaniem oraz zabawki wymagające rozwiązywania problemów.",
+        "Odmianą rasy jest kot orientalny długowłosy, który różni się od krótkowłosego jedynie długością sierści. W niektórych organizacjach, np. w CFA, oba rodzaje należą do wspólnej kategorii Oriental.",
+        "Ich bardzo krótka, jedwabista i przylegająca sierść jest łatwa w pielęgnacji i wymaga jedynie okazjonalnego czesania.",
+        "Jako rasa blisko spokrewniona z kotami syjamskimi mogą być predysponowane do niektórych schorzeń, m.in. postępującego zaniku siatkówki (PRA), amyloidozy oraz chorób serca. Zaleca się regularne badania profilaktyczne, w tym kontrolę kardiologiczną."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Oriental Shorthair",
+          "url": "https://tica.org/breed/oriental-shorthair/"
+        },
+        {
+          "title": "CFA – Oriental",
+          "url": "https://cfa.org/breed/oriental/"
+        },
+        {
+          "title": "Chewy – Oriental Shorthair",
+          "url": "https://www.chewy.com/education/cat-breeds/oriental-shorthair"
+        }
+      ]
+    },
+    {
+      "id": "Persian",
+      "name_en": "Persian",
+      "name_pl": "Kot perski",
+      "similar_breeds": [
+        "Exotic Shorthair",
+        "Himalayan",
+        "British Shorthair"
+      ],
+      "facts": [
+        "Kot perski jest jedną z najstarszych i najbardziej rozpoznawalnych ras kotów długowłosych. Jego przodkowie pochodzili z terenów dawnej Persji (dzisiejszy Iran) i trafili do Europy w XVII wieku. Współczesny typ rasy ukształtował się w wyniku selektywnej hodowli prowadzonej głównie w Wielkiej Brytanii i USA.",
+        "Koty perskie żyją średnio od 12 do 17 lat, jednak długość życia zależy m.in. od predyspozycji genetycznych i opieki nad zwierzęciem.",
+        "Najbardziej charakterystyczną cechą rasy jest bardzo długa, gęsta i jedwabista sierść z obfitym podszerstkiem. Wymaga ona codziennego szczotkowania, aby uniknąć powstawania kołtunów i filcowania się włosa.",
+        "Rasa ma krótki, szeroki pysk, duże okrągłe oczy i niewielkie, szeroko rozstawione uszy. Skrócona budowa czaszki (brachycefalia) jest cechą wyróżniającą, ale bywa też źródłem problemów zdrowotnych.",
+        "Z powodu płaskiego pyska koty perskie mogą mieć trudności z oddychaniem, nadmierne łzawienie oraz problemy ze zgryzem. Odpowiedzialni hodowcy dążą do łagodniejszego typu głowy z wyraźniejszym nosem.",
+        "Perski jest jedną z ras predysponowanych do dziedzicznej wielotorbielowatości nerek (PKD). Badania genetyczne pozwalają wykryć mutację u rodziców, dlatego warto wybierać hodowle przeprowadzające takie testy.",
+        "Koty tej rasy są spokojne, łagodne i stosunkowo ciche. Preferują spokojny tryb życia, a nie wspinaczkę czy intensywne zabawy, i zazwyczaj dobrze czują się w domu.",
+        "Występują w bardzo wielu umaszczeniach, m.in. jednolitych, szylkretowych, srebrzystych, dymnych i tabby, a także z białymi odmianami. Wiele organizacji dzieli je na grupy kolorystyczne.",
+        "Na bazie kotów perskich powstała rasa kot egzotyczny krótkowłosy, a także inne rasy, np. himalajska. Perskie koty miały też wpływ na rozwój wielu współczesnych ras długowłosych."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Persian",
+          "url": "https://tica.org/breed/persian/"
+        },
+        {
+          "title": "CFA – Persian",
+          "url": "https://cfa.org/breed/persian/"
+        },
+        {
+          "title": "GCCF – Cat Breeds",
+          "url": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/"
+        }
+      ]
+    },
+    {
+      "id": "Ragdoll",
+      "name_en": "Ragdoll",
+      "name_pl": "Ragdoll",
+      "similar_breeds": [
+        "Birman",
+        "Ragamuffin",
+        "Himalayan"
+      ],
+      "facts": [
+        "Rasa powstała w latach 60. XX wieku w Riverside w Kalifornii. Jej twórczynią była hodowczyni Ann Baker, która rozpoczęła pracę od białej, długowłosej kotki o imieniu Josephine i jej potomstwa.",
+        "Koty ragdoll żyją zazwyczaj od 12 do 15 lat, a niektóre osobniki dożywają dłuższego wieku.",
+        "Nazwa rasy („szmaciana lalka”) nawiązuje do skłonności wielu osobników do rozluźniania się na rękach opiekuna. Nie każdy kot tej rasy zachowuje się w ten sposób, a cecha ta bywa przeceniana.",
+        "Ragdoll to duży, ciężki kot o muskularnej budowie i półdługiej, jedwabistej sierści. Dorosłe samce mogą ważyć około 6–9 kg, a samice zwykle 4–6 kg.",
+        "Wszystkie koty tej rasy mają intensywnie niebieskie, owalne oczy oraz umaszczenie typu colorpoint, czyli ciemniejsze „punkty” na pysku, uszach, łapach i ogonie.",
+        "Rasa występuje w kilku wzorach, m.in. colorpoint (bez bieli), mitted (z białymi „rękawiczkami”), bicolor i van. Kocięta rodzą się białe, a docelowe umaszczenie rozwija się stopniowo przez około dwa lata.",
+        "Ragdolle dojrzewają powoli. Pełną dojrzałość fizyczną i ostateczny kolor sierści osiągają dopiero w wieku około 3–4 lat.",
+        "To koty łagodne, towarzyskie i przywiązane do ludzi. Często chodzą za opiekunami po domu i witają ich przy drzwiach. Zazwyczaj dobrze dogadują się z dziećmi oraz innymi zwierzętami.",
+        "Rasa ma predyspozycje do kardiomiopatii przerostowej (HCM), dlatego odpowiedzialni hodowcy wykonują badania genetyczne oraz USG serca. Sierść ma stosunkowo mało podszerstka, więc kołtuny pojawiają się rzadziej niż u kotów perskich."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Ragdoll",
+          "url": "https://tica.org/breed/ragdoll/"
+        },
+        {
+          "title": "CFA – Ragdoll",
+          "url": "https://cfa.org/breed/ragdoll/"
+        },
+        {
+          "title": "CFA – Most Popular Breeds for 2026",
+          "url": "https://cfa.org/cat-talk/most-popular-breeds-for-2026/"
+        }
+      ]
+    },
+    {
+      "id": "Russian_Blue",
+      "name_en": "Russian Blue",
+      "name_pl": "Kot rosyjski niebieski",
+      "similar_breeds": [
+        "Chartreux",
+        "Nebelung",
+        "Korat"
+      ],
+      "facts": [
+        "Rasa jest uznawana za naturalną. Według popularnej teorii jej przodkowie pochodzili z rejonu portu w Archangielsku w Rosji, skąd w XIX wieku marynarze zabrali je do Wielkiej Brytanii i Europy Północnej. Z tego powodu dawniej nazywano je „kotami z Archangielska”.",
+        "Koty rosyjskie niebieskie żyją zazwyczaj od 12 do 20 lat, a wiele osobników cieszy się dobrym zdrowiem do późnej starości.",
+        "Jedynym dopuszczalnym kolorem jest jednolity niebieski (szary), a poszczególne włosy mają jaśniejsze, srebrzyste zakończenia. Dzięki temu sierść wygląda, jakby delikatnie lśniła w świetle.",
+        "Sierść jest krótka, bardzo gęsta i miękka, o charakterystycznej, pluszowej fakturze. Jest to sierść podwójna, a jej pielęgnacja jest prosta i wymaga jedynie okazjonalnego czesania.",
+        "Dorosłe koty mają intensywnie zielone, szeroko rozstawione oczy w kształcie migdałów. Kocięta rodzą się z niebieskimi oczami, które z czasem zmieniają barwę, a docelowy zielony kolor pojawia się dopiero po kilku miesiącach lub później.",
+        "Charakterystyczna jest klinowata głowa z płaskim czołem, prostym nosem oraz delikatnie uniesionymi kącikami pyska. Daje to wrażenie lekkiego „uśmiechu”.",
+        "To koty inteligentne, spokojne i wrażliwe. Zazwyczaj mocno przywiązują się do jednego lub kilku domowników, natomiast wobec obcych bywają nieśmiałe i zdystansowane.",
+        "Lubią przewidywalny rytm dnia i spokojne otoczenie, a gwałtowne zmiany czy hałas mogą być dla nich stresujące. Jednocześnie chętnie się bawią, aportują i uczą się prostych sztuczek.",
+        "Rasa jest uznawana za stosunkowo zdrową i nie ma wielu poważnych, typowych dla niej chorób dziedzicznych. Koty te bywają skłonne do nadwagi, dlatego warto kontrolować ilość podawanego jedzenia."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Russian Blue",
+          "url": "https://tica.org/breed/russian-blue/"
+        },
+        {
+          "title": "CFA – Russian Blue",
+          "url": "https://cfa.org/breed/russian-blue/"
+        },
+        {
+          "title": "FIFe – Breeds",
+          "url": "https://fifeweb.org/cats/breeds/"
+        }
+      ]
+    },
+    {
+      "id": "Scottish_Fold",
+      "name_en": "Scottish Fold",
+      "name_pl": "Szkocki zwisłouchy",
+      "similar_breeds": [
+        "British Shorthair",
+        "Highland Fold",
+        "Exotic Shorthair"
+      ],
+      "facts": [
+        "Początki rasy sięgają 1961 roku, gdy w Szkocji w stanie Tayside William Ross, właściciel farmy, zauważył białą kotkę o imieniu Susie z uszami zagiętymi do przodu. Wspólnie z genetyczką Pat Turner rozpoczął hodowlę jej potomstwa.",
+        "Koty szkockie zwisłouche żyją średnio od 11 do 15 lat, jednak długość życia zależy w dużej mierze od zdrowia stawów i kośćca.",
+        "Charakterystyczne zagięte uszy są efektem dominującej mutacji genetycznej, która wpływa na budowę chrząstki. Kocięta rodzą się z prostymi uszami, a u osobników noszących mutację uszy zaczynają się zaginać po około 3–4 tygodniach życia.",
+        "Ta sama mutacja może powodować osteochondrodysplazję, czyli dziedziczną chorobę chrząstki i kości. Może ona prowadzić do bolesnych zmian w stawach i skróceniu kończyn lub ogona, dlatego rasa budzi poważne kontrowersje etyczne.",
+        "Z powodu problemów zdrowotnych niektóre organizacje felinologiczne, m.in. GCCF w Wielkiej Brytanii, nie rejestrują kotów tej rasy. W części krajów, np. w Holandii, hodowla kotów zwisłouchych jest ograniczona lub zakazana.",
+        "Odpowiedzialne programy hodowlane nie łączą dwóch kotów z zagiętymi uszami. Zamiast tego krzyżuje się je z odmianą prostouchą (Scottish Straight), która jest równie ważną częścią rasy.",
+        "Typowy Scottish Fold ma okrągłą głowę, duże okrągłe oczy i zaokrąglone policzki, co daje mu „sowią” aparycję. Sierść jest gęsta i występuje w wersji krótko- i długowłosej (Highland Fold).",
+        "Zagięcie uszu może mieć jeden, dwa lub trzy stopnie. Mutacja wpływa jednak na chrząstkę w całym ciele, więc wszystkie koty z zagiętymi uszami są nią w pewnym stopniu obciążone.",
+        "To koty łagodne, towarzyskie i spokojne, z cichym głosem. Dobrze znoszą życie w domu i zwykle łatwo przystosowują się do rodziny oraz innych zwierząt."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Scottish Fold",
+          "url": "https://tica.org/breed/scottish-fold/"
+        },
+        {
+          "title": "CFA – Scottish Fold",
+          "url": "https://cfa.org/breed/scottish-fold/"
+        },
+        {
+          "title": "CFA – Most Popular Breeds for 2022",
+          "url": "https://cfa.org/cat-talk/most-popular-breeds-for-2022/"
+        }
+      ]
+    },
+    {
+      "id": "Selkirk_Rex",
+      "name_en": "Selkirk Rex",
+      "name_pl": "Selkirk Rex",
+      "similar_breeds": [
+        "LaPerm",
+        "Devon Rex",
+        "Cornish Rex"
+      ],
+      "facts": [
+        "Rasa powstała w 1987 roku w stanie Montana w USA. Pierwszą kotką z kręconą sierścią była Miss DePesto, urodzona w schronisku i adoptowana przez hodowczynię Jeri Newman, która rozpoczęła dalszą hodowlę, krzyżując ją z kotami perskimi.",
+        "Koty Selkirk Rex żyją zazwyczaj od 12 do 15 lat.",
+        "Nazwa rasy pochodzi od imienia ojczyma hodowczyni Jeri Newman.",
+        "W odróżnieniu od ras Devon Rex i Cornish Rex, u których gen kręconej sierści jest recesywny, u kotów Selkirk Rex jest on dominujący. Dlatego kot z jednym takim genem również ma kręconą sierść.",
+        "Rasa występuje w odmianie krótko- i długowłosej. Sierść jest gęsta, miękka i „baranowata”, z lokami widocznymi szczególnie na brzuchu, szyi i ogonie.",
+        "Charakterystyczną cechą są kręcone wibrysy (wąsy) oraz brwi, które u wielu kotów są skręcone lub łamliwe.",
+        "Kocięta mogą mieć loki już od urodzenia, ale sierść zmienia się w trakcie wzrostu i ostatecznie dojrzewa dopiero w wieku około 2 lat.",
+        "To średnie lub duże koty o masywnej, muskularnej budowie ciała i zaokrąglonej głowie. Mają spokojny, cierpliwy charakter i zazwyczaj dobrze dogadują się z dziećmi oraz innymi zwierzętami.",
+        "Pielęgnacja kręconej sierści wymaga delikatności. Nie należy jej intensywnie szczotkować, ponieważ można zniszczyć loki. Zamiast tego lepiej delikatnie rozczesywać ją grzebieniem, najlepiej po lekkim zwilżeniu.",
+        "Rasa wywodzi się częściowo od kotów perskich, dlatego u rodziców zaleca się badania w kierunku wielotorbielowatości nerek (PKD) oraz kardiomiopatii przerostowej (HCM)."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Selkirk Rex",
+          "url": "https://tica.org/breed/selkirk-rex/"
+        },
+        {
+          "title": "CFA – Selkirk Rex",
+          "url": "https://cfa.org/breed/selkirk-rex/"
+        },
+        {
+          "title": "GCCF – Cat Breeds",
+          "url": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/"
+        }
+      ]
+    },
+    {
+      "id": "Siamese",
+      "name_en": "Siamese",
+      "name_pl": "Kot syjamski",
+      "similar_breeds": [
+        "Oriental Shorthair",
+        "Balinese",
+        "Tonkinese"
+      ],
+      "facts": [
+        "Kot syjamski pochodzi z Tajlandii (dawnego Syjamu). Opisano go w starożytnym rękopisie „Tamra Maew” (Księga poezji o kotach), pochodzącym z czasów królestwa Ayutthaya.",
+        "Koty syjamskie żyją zazwyczaj od 12 do 20 lat, a wiele osobników dożywa późnej starości w dobrej kondycji.",
+        "W Europie rasa stała się znana w drugiej połowie XIX wieku. Koty syjamskie pokazano na wystawie w Crystal Palace w Londynie w 1871 roku, a w 1884 roku para tych kotów została przywieziona do Wielkiej Brytanii przez konsula Owena Goulda.",
+        "Charakterystyczne umaszczenie colorpoint wynika z mutacji genu tyrozynazy, który jest wrażliwy na temperaturę. Kolor powstaje tylko w chłodniejszych częściach ciała, czyli na pysku, uszach, łapach i ogonie. Kocięta rodzą się niemal białe, a „punkty” ciemnieją z wiekiem.",
+        "Wszystkie koty syjamskie mają intensywnie niebieskie oczy w kształcie migdałów. To jedna z cech odróżniających je od blisko spokrewnionych kotów orientalnych, które są najczęściej zielonookie.",
+        "Rasa ma smukłą, wydłużoną sylwetkę, długą szyję, klinowatą głowę i duże uszy. Sierść jest bardzo krótka, błyszcząca i przylegająca do ciała, bez podszerstka, dzięki czemu jej pielęgnacja jest łatwa.",
+        "Koty syjamskie są jednymi z najbardziej „rozmownych” ras. Miauczą głośno i często, nawet w odpowiedzi na ludzką mowę, a ich głos bywa donośny i charakterystyczny.",
+        "To koty bardzo towarzyskie, inteligentne i aktywne. Silnie przywiązują się do opiekunów, domagają się uwagi i źle znoszą samotność, dlatego dobrze czują się w towarzystwie człowieka lub drugiego kota.",
+        "Obecnie wyróżnia się nowoczesny typ syjamski o bardzo smukłej sylwetce oraz typ tradycyjny (np. Thai lub Wichienmaat) o łagodniejszych proporcjach. Rasa może być predysponowana do m.in. postępującego zaniku siatkówki (PRA), amyloidozy i problemów z układem oddechowym."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Siamese",
+          "url": "https://tica.org/breed/siamese/"
+        },
+        {
+          "title": "CFA – Siamese",
+          "url": "https://cfa.org/breed/siamese/"
+        },
+        {
+          "title": "FIFe – Breeds",
+          "url": "https://fifeweb.org/cats/breeds/"
+        }
+      ]
+    },
+    {
+      "id": "Snowshoe",
+      "name_en": "Snowshoe",
+      "name_pl": "Snowshoe",
+      "similar_breeds": [
+        "Siamese",
+        "Birman",
+        "American Shorthair"
+      ],
+      "facts": [
+        "Rasa powstała w latach 60. XX wieku w Filadelfii w USA. Jej twórczyni, Dorothy Hinds-Daugherty, zauważyła w miocie kotów syjamskich trzy kocięta z białymi łapkami i postanowiła kontynuować hodowlę, krzyżując je z amerykańskimi krótkowłosymi w umaszczeniu bicolor.",
+        "Koty snowshoe żyją zazwyczaj od 14 do 19 lat.",
+        "Nazwa rasy („rakieta śnieżna”) nawiązuje do charakterystycznych białych „butków” na łapach, które wyglądają, jakby kot miał na sobie białe skarpetki.",
+        "Cechą rozpoznawczą jest umaszczenie colorpoint z białymi łapkami oraz często białym, odwróconym „V” na pysku. Rasa występuje głównie w kolorach seal point i blue point, a wszystkie koty mają niebieskie oczy.",
+        "Uzyskanie białych znaczeń zgodnych ze wzorcem jest bardzo trudne. Kocięta rodzą się białe, a docelowy układ barw ujawnia się dopiero z czasem, dlatego rasa jest do dziś stosunkowo rzadka.",
+        "To średniej wielkości, muskularne koty o zaskakująco dużej masie ciała. Mają zaokrągloną, ale klinowatą głowę i krótką, przylegającą sierść, która jest łatwa w pielęgnacji.",
+        "Koty snowshoe są łagodne, przyjazne i bardzo przywiązane do ludzi. Chętnie podążają za opiekunami i dobrze dogadują się z dziećmi oraz innymi zwierzętami.",
+        "Są mniej głośne niż koty syjamskie, ale potrafią komunikować się miękkim, niezbyt donośnym głosem. Są inteligentne, lubią zabawy interaktywne, a niektóre osobniki wykazują zainteresowanie wodą.",
+        "Rasa jest uznawana za zdrową. Zaleca się jednak wybór hodowli, która wykonuje badania zdrowotne, ponieważ wspólne pochodzenie z kotami syjamskimi niesie ze sobą ryzyko niektórych chorób dziedzicznych."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Snowshoe",
+          "url": "https://tica.org/breed/snowshoe/"
+        },
+        {
+          "title": "CFA – Snowshoe",
+          "url": "https://cfa.org/breed/snowshoe/"
+        },
+        {
+          "title": "GCCF – Cat Breeds",
+          "url": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/"
+        }
+      ]
+    },
+    {
+      "id": "Sphynx",
+      "name_en": "Sphynx",
+      "name_pl": "Sfinks",
+      "similar_breeds": [
+        "Peterbald",
+        "Donskoy",
+        "Devon Rex"
+      ],
+      "facts": [
+        "Współczesna rasa wywodzi się z kociaka o imieniu Prune, który urodził się w 1966 roku w Toronto w Kanadzie jako bezwłosy kot domowy. Dalsza hodowla rozwijała się w USA i Europie, a do poszerzenia puli genowej wykorzystano m.in. koty rasy Devon Rex.",
+        "Koty sfinks żyją zazwyczaj od 9 do 15 lat, w zależności od genetyki i opieki.",
+        "Nazwa pochodzi od podobieństwa do egipskich posągów Sfinksa. Mimo to rasa nie ma związku z Egiptem, a jej bezwłosość jest wynikiem naturalnej mutacji genetycznej.",
+        "Bezwłosość jest dziedziczona recesywnie. Koty sfinks nie są całkowicie nagie, ponieważ ich skóra pokryta jest delikatnym, ledwo wyczuwalnym meszkiem, który przypomina dotykiem skórkę brzoskwini.",
+        "Brak sierści sprawia, że sebum (łój skórny) nie jest wchłaniane przez włosy i gromadzi się na skórze. Dlatego koty tej rasy wymagają regularnych kąpieli oraz czyszczenia uszu i fałd skóry.",
+        "Skóra kotów sfinks jest wrażliwa na słońce i niskie temperatury. Warto chronić je przed oparzeniami i zapewnić ciepłe miejsce do spania, ponieważ często szukają ciepła, np. u opiekunów.",
+        "Rasa charakteryzuje się dużymi uszami, cytrynowatymi oczami, zmarszczoną skórą oraz muskularną sylwetką. Występuje we wszystkich kolorach i wzorach skóry, które widoczne są mimo braku sierści.",
+        "To koty wyjątkowo towarzyskie, energiczne i ciekawskie. Lubią być w centrum uwagi, chętnie wspinają się na wysokości i zazwyczaj dobrze dogadują się z ludźmi oraz innymi zwierzętami.",
+        "Koty te nie są w pełni „hipoalergiczne”. Alergeny (m.in. białko Fel d 1) znajdują się w ślinie i skórze, dlatego nie każda osoba z alergią dobrze je toleruje. Rasa bywa predysponowana do kardiomiopatii przerostowej (HCM), dlatego zaleca się regularne badania kardiologiczne."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Sphynx",
+          "url": "https://tica.org/breed/sphynx/"
+        },
+        {
+          "title": "CFA – Sphynx",
+          "url": "https://cfa.org/breed/sphynx/"
+        },
+        {
+          "title": "GCCF – Cat Breeds",
+          "url": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/"
+        }
+      ]
+    },
+    {
+      "id": "Turkish_Van",
+      "name_en": "Turkish Van",
+      "name_pl": "Turecki van",
+      "similar_breeds": [
+        "Turkish Angora",
+        "Norwegian Forest",
+        "Siberian"
+      ],
+      "facts": [
+        "Turecki van jest naturalną rasą pochodzącą z okolic jeziora Van we wschodniej Turcji. Przez wieki rozwijał się w surowym klimacie, co wpłynęło na jego wytrzymałość i zdolności adaptacyjne.",
+        "Koty tej rasy żyją zazwyczaj od 12 do 17 lat.",
+        "Do Wielkiej Brytanii pierwsze koty tej rasy sprowadziły w 1955 roku Laura Lushington i Sonia Halliday, które zainteresowały się nimi podczas podróży po Turcji. Uznaje się je za twórczynie hodowli tej rasy poza Turcją.",
+        "Rasa słynie z umaszczenia „van”: kot jest niemal całkowicie biały, a kolorowe znaczenia (np. rude, kremowe, czarne lub niebieskie) występują wyłącznie na głowie i ogonie. Czasem widoczna jest też niewielka plama na łopatce, którą legenda nazywa „odciskiem palca Allaha”.",
+        "Sierść jest półdługa, jedwabista i przypomina w dotyku kaszmir. Ma niewiele podszerstka, dzięki czemu rzadko się kołtuni, a jej pielęgnacja jest zazwyczaj prosta, choć latem następuje silne linienie.",
+        "Tureckie vany są znane z zamiłowania do wody. Bywają nazywane „pływającymi kotami”, a wiele osobników chętnie bawi się w wodzie, wchodzi do wanny lub brodzi w misce.",
+        "Oczy mogą być bursztynowe, niebieskie lub różnokolorowe (heterochromia). U kotów z dużą ilością bieli i niebieskimi oczami może występować wrodzona głuchota.",
+        "To duże, muskularne koty o silnej budowie. Rasa dojrzewa powoli i pełnię rozwoju fizycznego osiąga zazwyczaj w wieku 3–5 lat.",
+        "Są inteligentne, aktywne i energiczne. Uwielbiają skakać, wspinać się na wysokie miejsca i bawić się w aportowanie. W domu potrzebują dużo ruchu i zabaw, a ich przywiązanie do opiekuna jest silne, choć wiele osobników nie przepada za noszeniem na rękach."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Turkish Van",
+          "url": "https://tica.org/breed/turkish-van/"
+        },
+        {
+          "title": "CFA – Turkish Van",
+          "url": "https://cfa.org/breed/turkish-van/"
+        },
+        {
+          "title": "FIFe – Breeds",
+          "url": "https://fifeweb.org/cats/breeds/"
+        }
+      ]
     }
   ]
 }
