@@ -82,3 +82,70 @@
         grid-template-columns: 1fr;
     }
 }
+
+.breeds_data_note {
+    margin-top: 18px;
+    padding: 12px 16px;
+    background-color: rgba(24, 36, 40, 0.72);
+    border: 1px solid #2b3a3e;
+    border-left: 3px solid #7bb9ad;
+    border-radius: 8px;
+    color: #9ab0ab;
+    font-size: 12.5px;
+    font-style: italic;
+    line-height: 1.55;
+    text-align: left;
+}
+
+.breeds_data_note p {
+    margin: 0 0 6px;
+}
+
+.breeds_data_note p:last-child {
+    margin-bottom: 0;
+}
+
+.breeds_data_note strong {
+    font-style: normal;
+    font-weight: 600;
+    color: #ccd9d6;
+}
+
+.breed_similar {
+    margin-top: 10px !important;
+    font-size: 14px;
+    color: #ccd9d6 !important;
+}
+
+.breed_facts_block,
+.breed_sources_block {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #2b3a3e;
+}
+
+.breed_facts_block h3,
+.breed_sources_block h3 {
+    font-size: 15px;
+    margin: 0 0 8px;
+    color: #7bb9ad;
+}
+
+.breed_facts_list,
+.breed_sources_list {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #aabbb7;
+}
+
+.breed_facts_list li,
+.breed_sources_list li {
+    margin-bottom: 6px;
+}
+
+.breed_sources_list a {
+    color: #7bb9ad;
+    word-break: break-word;
+}

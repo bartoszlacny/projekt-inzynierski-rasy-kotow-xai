@@ -1,5 +1,6 @@
 import base64
 import io
+import json
 import logging
 from pathlib import Path
 from fastapi import FastAPI, File, HTTPException, UploadFile
@@ -90,6 +91,21 @@ def predict(image: UploadFile = File(...)):
         "gradcam": image_to_data_url(gradcam_image),
         "lime": image_to_data_url(lime_image),
     }
+
+
+BREEDS_INFO_PATH = Path(__file__).resolve().parent.parent / "models" / "breeds_info.json"
+
+
+@app.get("/api/breeds-info")
+def get_breeds_info():
+    if not BREEDS_INFO_PATH.exists():
+        raise HTTPException(status_code=404, detail="Nie znaleziono pliku breeds_info.json.")
+    try:
+        with BREEDS_INFO_PATH.open("r", encoding="utf-8") as f:
+            return json.load(f)
+    except OSError:
+        logger.exception("Błąd odczytu breeds_info.json")
+        raise HTTPException(status_code=500, detail="Błąd odczytu danych o rasach.")
 
 
 FRONTEND_DIR = Path(__file__).resolve().parent.parent / "frontend"

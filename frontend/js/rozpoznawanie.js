@@ -9,6 +9,117 @@ const upload_box = document.querySelector(".upload_box");
 const again_button = document.getElementById("again_button");
 const intro = document.querySelector(".breed_recognition");
 let last_result = null;
+let breeds_info_cache = null;
+const breed_details = document.getElementById("breed_details");
+const breed_details_title = document.getElementById("breed_details_title");
+const breed_similar_text = document.getElementById("breed_similar_text");
+const breed_random_fact = document.getElementById("breed_random_fact");
+const breed_disclaimer = document.getElementById("breed_disclaimer");
+
+function load_breeds_info() {
+    if (breeds_info_cache) {
+        return Promise.resolve(breeds_info_cache);
+    }
+    return fetch("/api/breeds-info")
+        .then(function (response) {
+            if (!response.ok) return null;
+            return response.json();
+        })
+        .then(function (json) {
+            breeds_info_cache = json;
+            return json;
+        })
+        .catch(function () {
+            return null;
+        });
+}
+
+function find_breed_entry(info_data, breed_label) {
+    if (!info_data || !Array.isArray(info_data.breeds) || !breed_label) return null;
+    const normalized = breed_label.trim().toLowerCase();
+    return info_data.breeds.find(function (item) {
+        const id_match = (item.id || "").toLowerCase() === normalized ||
+            (item.id || "").replace(/_/g, " ").toLowerCase() === normalized;
+        const en_match = (item.name_en || "").toLowerCase() === normalized;
+        const pl_match = (item.name_pl || "").toLowerCase() === normalized;
+        return id_match || en_match || pl_match;
+    }) || null;
+}
+
+function render_breed_details(top_breed) {
+    if (!breed_details || !top_breed) return;
+
+    load_breeds_info().then(function (info_data) {
+        const entry = find_breed_entry(info_data, top_breed.breed_result);
+        if (!entry) {
+            breed_details.classList.add("hidden");
+            return;
+        }
+
+        breed_details_title.textContent = `${entry.name_pl} (${entry.name_en})`;
+
+        if (Array.isArray(entry.similar_breeds) && entry.similar_breeds.length > 0) {
+            breed_similar_text.textContent = `Podobne rasy pod względem wyglądu: ${entry.similar_breeds.join(", ")}.`;
+            breed_similar_text.classList.remove("hidden");
+        } else {
+            breed_similar_text.classList.add("hidden");
+        }
+
+        if (Array.isArray(entry.facts) && entry.facts.length > 0) {
+            const random_index = Math.floor(Math.random() * entry.facts.length);
+            breed_random_fact.textContent = entry.facts[random_index];
+            breed_random_fact.parentElement.classList.remove("hidden");
+        } else {
+            breed_random_fact.parentElement.classList.add("hidden");
+        }
+
+        if (info_data.data_disclaimer) {
+            const sim_note = info_data.data_disclaimer.similar_breeds_note || "";
+            const life_note = info_data.data_disclaimer.lifespan_note || "";
+            breed_disclaimer.innerHTML = [
+                sim_note ? `<span>${sim_note}</span>` : "",
+                life_note ? `<span>${life_note}</span>` : ""
+            ].filter(Boolean).join("<br>");
+        }
+
+        breed_details.classList.remove("hidden");
+    });
+}
+
+const confidence_notice = document.getElementById("confidence_notice");
+const confidence_notice_text = document.getElementById("confidence_notice_text");
+
+function render_confidence_notice(top3) {
+    if (!confidence_notice || !confidence_notice_text || !Array.isArray(top3) || top3.length === 0) {
+        return;
+    }
+
+    const p1 = Math.round((top3[0].probability || 0) * 100);
+    const p2 = top3.length > 1 ? Math.round((top3[1].probability || 0) * 100) : 0;
+    const diff = top3.length > 1 ? (p1 - p2) : 100;
+
+    const is_close_call = top3.length > 1 && diff < 12;
+    const is_low_confidence = p1 < 55;
+
+    if (is_close_call || is_low_confidence) {
+        let reason = "";
+        if (is_close_call && is_low_confidence) {
+            reason = `Model rozpoznał rasę z <strong>${p1}%</strong> pewności, a kolejny wynik jest bardzo zbliżony (<strong>${p2}%</strong>).`;
+        } else if (is_close_call) {
+            reason = `Model rozpoznał rasę z <strong>${p1}%</strong> pewności, ale różnica względem drugiego wyniku (<strong>${p2}%</strong>) jest niewielka.`;
+        } else {
+            reason = `Model rozpoznał rasę z <strong>${p1}%</strong> pewności — wynik może być niejednoznaczny.`;
+        }
+
+        confidence_notice_text.innerHTML =
+            `${reason} Jeśli chcesz, aby model dokładniej rozpoznał kota, spróbuj przesłać wyraźniejsze zdjęcie w dobrym świetle, bez przeszkód zasłaniających sylwetkę lub pyszczek (np. kocy, mebli czy innych obiektów). Przy niejednoznacznym ujęciu lub rasie spoza bazy klasyfikacja oraz mapa wyjaśnienia mogą być mniej trafne.`;
+
+        confidence_notice.classList.remove("hidden");
+    } else {
+        confidence_notice_text.innerHTML = "";
+        confidence_notice.classList.add("hidden");
+    }
+}
 
 const xai_descriptions = {
     gradcam: "Mapa ciepła pokazuje, które fragmenty zdjęcia miały największy wpływ na decyzję modelu. Im cieplejszy kolor, tym większy wpływ.",
@@ -90,6 +201,11 @@ function show_result(data) {
     result.classList.remove("hidden");
     upload_box.classList.add("hidden");
     intro.classList.add("hidden");
+
+    if (Array.isArray(data.top3) && data.top3.length > 0) {
+        render_breed_details(data.top3[0]);
+        render_confidence_notice(data.top3);
+    }
 }
 
 function show_xai(name) {
@@ -191,4 +307,9 @@ again_button.addEventListener("click", function () {
     result.classList.add("hidden");
     upload_box.classList.remove("hidden");
     intro.classList.remove("hidden");
+
+    if (confidence_notice && confidence_notice_text) {
+        confidence_notice_text.innerHTML = "";
+        confidence_notice.classList.add("hidden");
+    }
 });

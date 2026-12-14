@@ -1,0 +1,379 @@
+{
+  "data_disclaimer": {
+    "lifespan_note": "Podane długości życia są orientacyjnymi wartościami publikowanymi przez organizacje felinologiczne i serwisy zajmujące się kotami. Nie oznaczają gwarantowanej długości życia każdego osobnika.",
+    "similar_breeds_note": "Podobieństwo ras odnosi się przede wszystkim do wyglądu zewnętrznego, sylwetki, rodzaju sierści i umaszczenia. Nie oznacza automatycznie bliskiego pokrewieństwa genetycznego."
+  },
+  "breeds": [
+    {
+      "id": "Abyssinian",
+      "name_en": "Abyssinian",
+      "name_pl": "Kot abisyński",
+      "similar_breeds": [
+        "Somali",
+        "Singapura"
+      ],
+      "facts": [
+        "Kot abisyński jest uznawany za jedną z najstarszych ras kotów. Mimo podobieństwa do kotów przedstawianych na starożytnych egipskich malowidłach badania genetyczne wskazują, że jego przodkowie pochodzili z rejonów wybrzeża Oceanu Indyjskiego i Azji Południowo-Wschodniej.",
+        "Koty abisyńskie żyją średnio od 14 do 17 lat, a niektóre osobniki dożywają nawet ponad 20 lat.",
+        "Charakterystyczną cechą tej rasy jest tzw. umaszczenie ticked (agouti). Każdy włos ma kilka naprzemiennych pasm o różnej intensywności barwy, dzięki czemu sierść sprawia wrażenie delikatnie połyskującej.",
+        "Są niezwykle zwinne, energiczne i ciekawskie. Uwielbiają wspinaczkę, eksplorowanie otoczenia oraz zabawy wymagające aktywności fizycznej i umysłowej.",
+        "Często określa się je mianem „kotów o psim charakterze”, ponieważ silnie przywiązują się do opiekunów, chętnie uczestniczą w codziennych czynnościach domowników i potrafią nauczyć się aportowania.",
+        "Zamiast głośnego miauczenia często komunikują się delikatnymi ćwierkaniami i trelami. Są stosunkowo cichą rasą, choć potrafią być bardzo ekspresyjne podczas zabawy.",
+        "Preferują przebywanie na wysokościach. Chętnie obserwują otoczenie z szaf, półek i wysokich drapaków, dlatego warto zapewnić im odpowiednią przestrzeń do wspinaczki.",
+        "Ich krótka sierść jest stosunkowo łatwa w pielęgnacji i nie wymaga częstego czesania.",
+        "Rasa może być predysponowana do niektórych chorób dziedzicznych, m.in. niedoboru kinazy pirogronianowej (PK-Def) oraz postępującego zaniku siatkówki (PRA). Odpowiedzialni hodowcy wykonują badania genetyczne w kierunku tych schorzeń."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Abyssinian",
+          "url": "https://tica.org/breed/abyssinian/"
+        },
+        {
+          "title": "CFA – Abyssinian",
+          "url": "https://cfa.org/breed/abyssinian/"
+        },
+        {
+          "title": "GCCF – Cat Breeds",
+          "url": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/"
+        }
+      ]
+    },
+    {
+      "id": "American_Curl",
+      "name_en": "American Curl",
+      "name_pl": "Kot amerykański curl",
+      "similar_breeds": [
+        "Highlander",
+        "Devon Rex"
+      ],
+      "facts": [
+        "Rasa powstała w Lakewood w Kalifornii w 1981 roku w wyniku spontanicznej mutacji genetycznej. Pierwszą znaną przedstawicielką rasy była czarna, długowłosa kotka o imieniu Shulamith, znaleziona przez rodzinę Ruga.",
+        "Koty tej rasy żyją średnio od 10 do 20 lat, w zależności od indywidualnych predyspozycji i warunków życia.",
+        "Charakterystyczną cechą American Curl są uszy wywinięte do tyłu w kształcie delikatnego łuku. Mutacja odpowiadająca za ich wygląd jest dziedziczona autosomalnie dominująco.",
+        "Kocięta rodzą się z prostymi uszami. Zaczynają się one zawijać już po około 2–3 dniach życia, a ostateczny kształt uzyskują w przybliżeniu w wieku 4 miesięcy.",
+        "Rasa występuje w dwóch odmianach: krótkowłosej i długowłosej. Sierść w obu przypadkach jest jedwabista, przylegająca do ciała i pozbawiona obfitego podszerstka, dzięki czemu jej pielęgnacja jest stosunkowo łatwa.",
+        "American Curl bywa nazywany „Piotrusiem Panem wśród kotów”, ponieważ nawet w dorosłym wieku zachowuje młodzieńczą energię, ciekawość świata i chęć do zabawy.",
+        "To bardzo towarzyskie koty, które lubią uczestniczyć w codziennych czynnościach domowników. Często podążają za opiekunami i domagają się ich uwagi, ale nie należą do szczególnie głośnych ras.",
+        "Są inteligentne i potrafią samodzielnie otwierać drzwi, szafki, a nawet manipulować klamkami. Niektóre osobniki można również nauczyć aportowania.",
+        "Ich charakterystyczne uszy wymagają delikatnego traktowania. Nie należy na siłę ich zginać ani ustawiać w nienaturalnej pozycji, ponieważ chrząstka może ulec uszkodzeniu."
+      ],
+      "sources": [
+        {
+          "title": "TICA – American Curl",
+          "url": "https://tica.org/breed/american-curl/"
+        },
+        {
+          "title": "TICA – American Curl Longhair",
+          "url": "https://tica.org/breed/american-curl-longhair/"
+        }
+      ]
+    },
+    {
+      "id": "Bengal",
+      "name_en": "Bengal",
+      "name_pl": "Kot bengalski",
+      "similar_breeds": [
+        "Ocicat",
+        "Egyptian Mau",
+        "Savannah"
+      ],
+      "facts": [
+        "Rasa powstała w wyniku krzyżowania kotów domowych z azjatyckim kotem lamparcim (Prionailurus bengalensis). Celem hodowli było uzyskanie kota domowego o egzotycznym wyglądzie przypominającym dzikiego kota.",
+        "Koty bengalskie żyją zazwyczaj od 12 do 20 lat, choć długość życia zależy od wielu czynników, m.in. genetyki, diety i warunków utrzymania.",
+        "Ich najbardziej charakterystyczną cechą jest umaszczenie przypominające futro dzikich kotów. Mogą mieć cętki, rozety lub marmurkowe wzory. Charakterystyczny wygląd sierści jest jedną z głównych cech wyróżniających tę rasę.",
+        "Bengalskie koty często wykazują duże zainteresowanie wodą. Niektóre osobniki lubią bawić się w misce, fontannie, a nawet próbują towarzyszyć opiekunom podczas kąpieli.",
+        "Są niezwykle energiczne, inteligentne i ciekawskie. Uwielbiają wspinaczkę, skoki oraz zabawy wymagające polowania na poruszające się przedmioty.",
+        "Silnie przywiązują się do swoich opiekunów i potrzebują regularnej interakcji. Nie są zazwyczaj kotami, które zadowalają się całodziennym odpoczynkiem na kanapie.",
+        "Potrafią wydawać różnorodne dźwięki, w tym charakterystyczne ćwierkania, trele i odgłosy przypominające nawoływanie. Są często bardziej wokalne niż wiele innych ras.",
+        "Niektóre bengale można nauczyć chodzenia na smyczy w odpowiednio dobranych szelkach. Najlepiej rozpocząć przyzwyczajanie do nich już w młodym wieku.",
+        "Ze względu na wysoką inteligencję i potrzebę aktywności dobrze odnajdują się w domach wyposażonych w wysokie drapaki, półki, zabawki interaktywne i miejsca umożliwiające wspinaczkę."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Bengal",
+          "url": "https://tica.org/breed/bengal/"
+        },
+        {
+          "title": "Royal Bengal Cattery – 27 Facts About Bengals",
+          "url": "https://royalbengalcattery.com/about-bengals/27-facts-about-bengals"
+        },
+        {
+          "title": "Animalia – Bengal Cat",
+          "url": "https://animalia.bio/pl/pets/bengal-cat"
+        }
+      ]
+    },
+    {
+      "id": "Bombay",
+      "name_en": "Bombay",
+      "name_pl": "Kot bombajski",
+      "similar_breeds": [
+        "Burmese",
+        "Oriental Shorthair"
+      ],
+      "facts": [
+        "Rasa powstała w Stanach Zjednoczonych w latach 50. i 60. XX wieku. Hodowczyni Nikki Horner rozpoczęła program hodowlany, którego celem było uzyskanie kota przypominającego miniaturową czarną panterę. Wykorzystano do tego koty burmskie i amerykańskie krótkowłose.",
+        "Nazwa rasy nawiązuje do indyjskiego miasta Bombaj (obecnie Mumbai) oraz występujących w Indiach czarnych lampartów.",
+        "Koty bombajskie są średniej wielkości, ale mają mocną, muskularną budowę ciała. Ich krótka, przylegająca do ciała sierść jest intensywnie czarna i błyszcząca, a oczy mają najczęściej barwę złotą lub miedzianą.",
+        "W przeciwieństwie do wielu innych ras koty bombajskie występują wyłącznie w czarnym umaszczeniu. Ich charakterystyczny wygląd jest wynikiem celowej selekcji hodowlanej.",
+        "Uwielbiają ludzkie towarzystwo i często określa się je mianem „kotów na rzep”, ponieważ chętnie podążają za opiekunami, siadają na ich kolanach i uczestniczą w codziennych czynnościach.",
+        "Są inteligentne, ciekawskie i chętne do nauki. Można je nauczyć prostych sztuczek, a także różnych zabaw interaktywnych.",
+        "Jako młode koty są zazwyczaj bardzo aktywne i skore do zabawy. Wraz z wiekiem często stają się spokojniejsze i chętniej odpoczywają w pobliżu domowników.",
+        "Pomimo muskularnej budowy są bardzo zwinne i lubią wspinać się oraz obserwować otoczenie z wysokości.",
+        "Dobrze przystosowują się do życia w mieszkaniu, ale potrzebują uwagi i regularnej zabawy. Zazwyczaj dobrze dogadują się z dziećmi i innymi zwierzętami, jeśli zostały odpowiednio z nimi zapoznane."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Bombay",
+          "url": "https://tica.org/breed/bombay/"
+        },
+        {
+          "title": "CFA – Bombay",
+          "url": "https://cfa.org/breed/bombay/"
+        },
+        {
+          "title": "FELIWAY – 25 Facts About the Bombay Cat",
+          "url": "https://us.feliway.com/blogs/news/25-facts-about-the-bombay-cat"
+        }
+      ]
+    },
+    {
+      "id": "British_Shorthair",
+      "name_en": "British Shorthair",
+      "name_pl": "Kot brytyjski krótkowłosy",
+      "similar_breeds": [
+        "Chartreux",
+        "Russian Blue",
+        "European Shorthair"
+      ],
+      "facts": [
+        "Kot brytyjski krótkowłosy jest jedną z najstarszych ras kotów. Uważa się, że jego przodkowie zostali sprowadzeni na Wyspy Brytyjskie przez Rzymian, gdzie pomagali chronić zapasy żywności przed gryzoniami.",
+        "Koty tej rasy żyją średnio od 12 do 20 lat, zależnie od indywidualnych predyspozycji, genetyki i warunków życia.",
+        "Charakterystyczną cechą rasy jest krępa, muskularna sylwetka, okrągła głowa, pełne policzki oraz gęsta, pluszowa sierść. Dzięki temu często przypominają pluszowe misie.",
+        "Najbardziej rozpoznawalnym umaszczeniem jest niebieskoszare, określane jako „blue”. Brytyjskie krótkowłose występują jednak w wielu innych kolorach i wzorach, m.in. białym, czarnym, kremowym, srebrzystym i pręgowanym.",
+        "Kolor oczu zależy od umaszczenia kota. U niebieskich brytyjskich krótkowłosych często występują oczy miedziane lub złote, natomiast u odmian srebrzystych mogą być zielone, a u kotów colourpoint niebieskie.",
+        "Są spokojne, łagodne i stosunkowo niezależne. Lubią przebywać w pobliżu swoich opiekunów, ale nie wszystkie osobniki przepadają za noszeniem na rękach lub długim siedzeniem na kolanach.",
+        "Nie należą do najbardziej aktywnych ras, jednak regularnie potrzebują zabawy i ruchu. Potrafią mieć krótkie okresy intensywnej aktywności, podczas których zachowują się jak młode kocięta.",
+        "Rasa występuje również w odmianie długowłosej – British Longhair. Obie odmiany mają podobną budowę ciała i temperament, różnią się przede wszystkim długością sierści.",
+        "Brytyjski krótkowłosy bywa kojarzony z Kotem z Cheshire z książki „Alicja w Krainie Czarów” Lewisa Carrolla. Istnieje przypuszczenie, że charakterystyczny okrągły pyszczek tej rasy mógł zainspirować ilustracje tej postaci."
+      ],
+      "sources": [
+        {
+          "title": "TICA – British Shorthair",
+          "url": "https://tica.org/breed/british-shorthair/"
+        },
+        {
+          "title": "Animalia – British Shorthair",
+          "url": "https://animalia.bio/pl/pets/british-shorthair"
+        },
+        {
+          "title": "FELIWAY – 24 Fun Facts About British Shorthair Cats",
+          "url": "https://www.feliway.co.uk/blogs/news/24-fun-facts-about-british-shorthair-cats"
+        }
+      ]
+    },
+    {
+      "id": "Egyptian_Mau",
+      "name_en": "Egyptian Mau",
+      "name_pl": "Kot egipski mau",
+      "similar_breeds": [
+        "Bengal",
+        "Ocicat",
+        "Savannah"
+      ],
+      "facts": [
+        "Współczesna hodowla rasy rozpoczęła się dzięki księżnej Natalie Trubetskoy, która zainteresowała się egipskimi kotami podczas pobytu w Rzymie. W 1956 roku wyemigrowała do Stanów Zjednoczonych, zabierając ze sobą trzy koty mau, od których rozpoczęła dalszą hodowlę.",
+        "Koty egipskie mau żyją zazwyczaj od 10 do 15 lat, a przy odpowiedniej opiece mogą dożywać jeszcze starszego wieku.",
+        "Egyptian Mau jest jedną z nielicznych naturalnie cętkowanych ras kotów domowych. Wzór na sierści występuje naturalnie i nie jest wyłącznie efektem selektywnego krzyżowania.",
+        "Uważa się je za jedne z najszybszych kotów domowych. Według TICA osiągnięta przez przedstawicieli tej rasy prędkość wynosiła nawet około 48 km/h.",
+        "Nazwa „mau” w starożytnym języku egipskim oznaczała „kot”. Przedstawienia cętkowanych kotów przypominających współczesne mau można znaleźć na starożytnych egipskich malowidłach i papirusach, pochodzących nawet z około 1550 roku p.n.e.",
+        "Charakterystyczną cechą rasy są duże, agrestowozielone oczy, które nadają kotu nieco zaniepokojony wyraz pyska. Na czole znajduje się również charakterystyczny wzór przypominający literę „M”, określany jako znak skarabeusza.",
+        "Koty te mają dłuższe tylne kończyny niż przednie oraz charakterystyczny fałd skóry rozciągający się od brzucha do tylnych nóg. Budowa ta pomaga im wykonywać długie i wysokie skoki.",
+        "Wobec swoich opiekunów są czułe, lojalne i przywiązane, ale wobec obcych mogą być nieśmiałe i zachowawcze. Są również wrażliwe na nagłe, głośne dźwięki.",
+        "Są bardzo inteligentne, aktywne i spostrzegawcze. Potrafią samodzielnie otwierać drzwi i szuflady, a niektóre osobniki wykazują duże zainteresowanie wodą.",
+        "Występują w trzech podstawowych odmianach kolorystycznych: srebrnej, brązowej i dymnej. Wszystkie powinny mieć charakterystyczne zielone oczy."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Egyptian Mau",
+          "url": "https://tica.org/breed/egyptian-mau/"
+        },
+        {
+          "title": "CFA – Egyptian Mau",
+          "url": "https://cfa.org/breed/egyptian-mau/"
+        },
+        {
+          "title": "Chewy – Egyptian Mau",
+          "url": "https://www.chewy.com/education/cat-breeds/egyptian-mau"
+        },
+        {
+          "title": "Purina – Egyptian Mau",
+          "url": "https://www.purina.com/cats/cat-breeds/egyptian-mau"
+        }
+      ]
+    },
+    {
+      "id": "Exotic_Shorthair",
+      "name_en": "Exotic Shorthair",
+      "name_pl": "Kot egzotyczny krótkowłosy",
+      "similar_breeds": [
+        "Persian",
+        "British Shorthair"
+      ],
+      "facts": [
+        "Rasa powstała w Stanach Zjednoczonych w wyniku krzyżowania kotów perskich z amerykańskimi krótkowłosymi. Początkowo hodowcy chcieli uzyskać u kotów amerykańskich krótkowłosych srebrne umaszczenie i zielone oczy charakterystyczne dla persów. Z czasem zdecydowano się stworzyć odrębną rasę o wyglądzie persa, ale z krótką sierścią.",
+        "Pierwotnie nowa rasa miała nosić nazwę „Sterling”, nawiązującą do srebrzystego umaszczenia. Ostatecznie wybrano nazwę Exotic Shorthair, ponieważ zaakceptowano również inne kolory i wzory sierści.",
+        "Współczesny standard rasy jest bardzo zbliżony do standardu kota perskiego. Główną różnicą jest długość sierści – egzotyk ma krótką, gęstą i pluszową okrywę włosową, natomiast pers ma długie futro.",
+        "Z tego powodu koty egzotyczne bywają nazywane „persami w piżamie”. Mają podobnie zaokrągloną głowę, krótki pyszczek, duże oczy i pełne policzki.",
+        "Koty tej rasy są spokojne, łagodne i bardzo przywiązane do swoich opiekunów. Często podążają za nimi z pokoju do pokoju, a gdy domownicy odpoczywają, chętnie wskakują na kolana.",
+        "W porównaniu z kotami perskimi egzotyki są zazwyczaj bardziej aktywne, ciekawskie i skłonne do zabawy. Chętnie gonią zabawki, obserwują otoczenie i interesują się różnymi przedmiotami.",
+        "Pomimo krótkiej sierści wymagają regularnego czesania, ponieważ ich futro jest wyjątkowo gęste. Konieczne może być również regularne oczyszczanie okolic oczu, które ze względu na budowę pyska bywają podatne na łzawienie.",
+        "W miotach mogą pojawiać się również kocięta długowłose, co wynika z dziedziczenia genów odpowiedzialnych za długość sierści. Takie osobniki mogą być klasyfikowane odmiennie w zależności od organizacji felinologicznej.",
+        "Koty egzotyczne mają skrócony pyszczek, dlatego niektóre osobniki mogą być podatne na problemy związane z brachycefalią, m.in. trudności z oddychaniem, nadmierne łzawienie i problemy z uzębieniem. Warto wybierać hodowle, które stawiają zdrowie i prawidłową budowę czaszki ponad ekstremalnie spłaszczony pyszczek.",
+        "Długość życia podawana przez organizacje felinologiczne różni się. TICA wskazuje około 8–11 lat, natomiast GCCF podaje około 12–15 lat. Warto traktować te wartości jako orientacyjne, a nie gwarantowaną długość życia."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Exotic Shorthair",
+          "url": "https://tica.org/breed/exotic-shorthair/"
+        },
+        {
+          "title": "CFA – Exotic",
+          "url": "https://cfa.org/breed/exotic/"
+        },
+        {
+          "title": "GCCF – Exotic Shorthair",
+          "url": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/exotic-shorthair/"
+        },
+        {
+          "title": "PubMed – Facial Conformation Characteristics in Persian and Exotic Shorthair Cats",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33655782/"
+        },
+        {
+          "title": "PubMed – Influence of Feline Brachycephaly on Respiratory, Gastrointestinal, Sleep, and Activity Abnormalities",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36582029/"
+        }
+      ]
+    },
+    {
+      "id": "Maine_Coon",
+      "name_en": "Maine Coon",
+      "name_pl": "Kot maine coon",
+      "similar_breeds": [
+        "Norwegian Forest",
+        "Siberian",
+        "Turkish Angora"
+      ],
+      "facts": [
+        "Maine Coon jest jedną z najstarszych naturalnych ras kotów pochodzących z Ameryki Północnej. Za jego ojczyznę uznaje się stan Maine w Stanach Zjednoczonych. Dokładne pochodzenie rasy nie jest znane, jednak najczęściej przyjmuje się, że wywodzi się od kotów domowych oraz długowłosych kotów przywiezionych zza oceanu.",
+        "Koty tej rasy żyją średnio około 12–15 lat, choć niektóre osobniki mogą dożywać starszego wieku.",
+        "Maine Coon należy do największych ras kotów domowych. Dorosłe samce mogą ważyć nawet około 8–10 kg, a samice są zazwyczaj mniejsze. Pełną dojrzałość fizyczną osiągają dopiero w wieku około 4–5 lat.",
+        "Charakterystyczną cechą ich wyglądu są duże uszy zakończone pędzelkami, długi i puszysty ogon oraz gęsta, półdługa sierść, która chroni je przed chłodem i wilgocią.",
+        "Wokół szyi mają charakterystyczną kryzę przypominającą lwią grzywę. Sierść jest dłuższa również na brzuchu i tylnych kończynach, a krótsza na grzbiecie i ramionach.",
+        "Pomimo imponujących rozmiarów są łagodne, przyjazne i towarzyskie. Często określa się je mianem „łagodnych olbrzymów”. Dobrze odnajdują się w rodzinach, również tych posiadających dzieci i inne zwierzęta.",
+        "Są znane z charakterystycznych dźwięków przypominających ćwierkanie i trelowanie. Zamiast typowego miauczenia często komunikują się z opiekunami właśnie w ten sposób.",
+        "Wiele Maine Coonów wykazuje duże zainteresowanie wodą. Ich sierść jest częściowo wodoodporna, a niektóre osobniki chętnie bawią się wodą, a nawet zanurzają w niej swoje zabawki.",
+        "Rasa jest związana z polidaktylią, czyli występowaniem dodatkowych palców u łap. Cecha ta była stosunkowo częsta u dawnych Maine Coonów, a dodatkowe palce mogły pomagać im w poruszaniu się po śniegu. Obecnie istnieje również odmiana hodowlana określana jako Maine Coon Polydactyl.",
+        "Maine Coon został oficjalnie uznany za kota stanowego Maine w 1985 roku. Wcześniej, w 1895 roku, pręgowana kotka o imieniu Cosie zdobyła tytuł najlepszego kota podczas wystawy w Madison Square Garden w Nowym Jorku."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Maine Coon",
+          "url": "https://tica.org/breed/maine-coon/"
+        },
+        {
+          "title": "TICA – Maine Coon Breed Standard",
+          "url": "https://tica.org/wp-content/uploads/2025/04/MaineCoonMCP.pdf"
+        },
+        {
+          "title": "Royal Canin – Maine Coon",
+          "url": "https://www.royalcanin.com/pl/cats/breeds/maine-coon"
+        },
+        {
+          "title": "VCA Animal Hospitals – Maine Coon",
+          "url": "https://vcahospitals.com/know-your-pet/cat-breeds/maine-coon"
+        }
+      ]
+    },
+    {
+      "id": "Manx",
+      "name_en": "Manx",
+      "name_pl": "Kot manx",
+      "similar_breeds": [
+        "Cymric",
+        "Japanese Bobtail",
+        "Kurilian Bobtail"
+      ],
+      "facts": [
+        "Manx to starożytna rasa pochodząca z Wyspy Man, położonej na Morzu Irlandzkim. Koty te były znane już w XVI wieku, a sama rasa należy do najstarszych ras wystawowych. Została również uwzględniona wśród ras rejestrowanych przez CFA w 1906 roku.",
+        "Charakterystyczny brak ogona jest wynikiem naturalnej mutacji genetycznej, która rozprzestrzeniła się wśród kotów zamieszkujących wyspę. Nie wszystkie koty Manx rodzą się jednak całkowicie bez ogona.",
+        "Wyróżnia się kilka odmian zależnych od długości ogona: Rumpy (całkowity brak ogona), Rumpy Riser (niewielkie zgrubienie w miejscu ogona), Stumpy (krótki ogon) oraz Longy (ogon częściowo zachowany).",
+        "Gen odpowiedzialny za brak ogona może wiązać się również z wadami rozwojowymi kręgosłupa i układu nerwowego, określanymi jako zespół Manx. Z tego powodu odpowiedzialna hodowla i badania zdrowotne są szczególnie istotne.",
+        "Manx ma charakterystyczną, zaokrągloną sylwetkę, krótkie plecy, mocne tylne kończyny oraz zaokrągloną głowę. Tylne nogi są wyraźnie dłuższe od przednich, co nadaje kotu charakterystyczną postawę.",
+        "Ze względu na budowę ciała i sposób poruszania się koty Manx bywają nazywane „kotami-królikami” (bunny cats). Ich tylne kończyny umożliwiają im wykonywanie wysokich skoków.",
+        "Długowłosa odmiana Manxa jest określana jako Cymric. Obie odmiany mają podobną budowę ciała i charakter, a różnią się przede wszystkim długością sierści.",
+        "Koty Manx są inteligentne, czułe i silnie przywiązują się do opiekunów. Niektóre osobniki szczególnie mocno przywiązują się do jednej lub dwóch osób, a ich zachowanie bywa porównywane do psiego.",
+        "Uwielbiają zabawy interaktywne, a wiele z nich chętnie aportuje zabawki. Potrafią również komunikować się za pomocą ćwierkań, treli i delikatnych miauknięć.",
+        "Podczas podnoszenia kota Manx należy zachować szczególną ostrożność i odpowiednio podtrzymywać jego tylne partie ciała. Okolica, w której znajduje się ogon lub jego pozostałość, może być wrażliwa na ucisk."
+      ],
+      "sources": [
+        {
+          "title": "CFA – Manx",
+          "url": "https://cfa.org/breed/manx/"
+        },
+        {
+          "title": "TICA – Manx",
+          "url": "https://tica.org/breed/manx/"
+        },
+        {
+          "title": "TICA – Manx Tailed",
+          "url": "https://tica.org/breed/manx-tailed/"
+        },
+        {
+          "title": "VCA Animal Hospitals – Manx",
+          "url": "https://vcahospitals.com/know-your-pet/cat-breeds/manx"
+        },
+        {
+          "title": "Chewy – Manx Cat",
+          "url": "https://www.chewy.com/education/cat-breeds/manx-cat"
+        }
+      ]
+    },
+    {
+      "id": "Norwegian_Forest",
+      "name_en": "Norwegian Forest",
+      "name_pl": "Kot norweski leśny",
+      "similar_breeds": [
+        "Maine Coon",
+        "Siberian",
+        "Turkish Angora"
+      ],
+      "facts": [
+        "Kot norweski leśny jest naturalną rasą pochodzącą ze Skandynawii, a dokładniej z Norwegii. Przez wiele stuleci koty te rozwijały się w trudnych warunkach klimatycznych, dzięki czemu wykształciły mocną budowę ciała i gęstą sierść chroniącą przed zimnem.",
+        "Norweskie koty leśne żyją zazwyczaj od 13 do 16 lat.",
+        "W Norwegii rasa znana jest jako „Skogkatt”, co oznacza „kota leśnego”. Jej przedstawiciele pojawiają się w skandynawskich legendach i mitologii nordyckiej.",
+        "Według mitologii nordyckiej bogini Freja podróżowała rydwanem ciągniętym przez dwa ogromne koty. Zwierzęta te bywają utożsamiane z kotami przypominającymi dzisiejsze norweskie koty leśne.",
+        "Charakterystyczną cechą rasy jest długa, dwuwarstwowa sierść. Składa się z gęstego, wełnistego podszerstka oraz dłuższego włosa okrywowego, który pomaga chronić kota przed zimnem, deszczem i śniegiem.",
+        "Ich sierść zmienia się w zależności od pory roku. Zimą staje się wyjątkowo gęsta i obfita, natomiast latem jest znacznie krótsza i lżejsza.",
+        "Koty norweskie leśne mają mocną, muskularną sylwetkę, trójkątną głowę, duże uszy często zakończone pędzelkami oraz długi, puszysty ogon. Ich tylne kończyny są dłuższe od przednich, co pomaga im podczas wspinania się.",
+        "Są wyjątkowo dobrymi wspinaczami i uwielbiają przebywać na wysokościach. Ich silne kończyny pozwalają im wykonywać wysokie skoki i sprawnie poruszać się po drzewach oraz innych pionowych powierzchniach.",
+        "Pomimo imponującego wyglądu są zazwyczaj łagodne, przyjazne i towarzyskie. Lubią przebywać w pobliżu domowników, ale zachowują również sporą niezależność i nie zawsze domagają się bezpośredniej uwagi.",
+        "Rasa dojrzewa stosunkowo wolno. Pełną dojrzałość fizyczną osiąga dopiero w wieku około 4–5 lat. Pomimo długiej sierści jej pielęgnacja nie jest tak wymagająca, jak mogłoby się wydawać – zazwyczaj wystarcza regularne czesanie, szczególnie w okresach linienia."
+      ],
+      "sources": [
+        {
+          "title": "TICA – Norwegian Forest",
+          "url": "https://tica.org/breed/norwegian-forest/"
+        },
+        {
+          "title": "GCCF – Norwegian Forest Cat",
+          "url": "https://www.gccfcats.org/getting-a-cat/choosing/cat-breeds/norwegian-forest-cat/"
+        },
+        {
+          "title": "CFA – Breeds",
+          "url": "https://cfa.org/Breeds/"
+        }
+      ]
+    }
+  ]
+}
