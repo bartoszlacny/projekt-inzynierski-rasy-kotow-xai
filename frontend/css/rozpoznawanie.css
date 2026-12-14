@@ -166,3 +166,63 @@
 .hidden {
     display: none;
 }
+
+.breed_details {
+    margin-top: 20px;
+    padding: 16px 20px;
+    background-color: #141e22;
+    border: 1px solid #354448;
+    border-radius: 5px;
+}
+
+.breed_details h3 {
+    margin: 0 0 8px 0;
+    color: #ccd9d6;
+}
+
+.breed_details p {
+    margin: 0 0 8px 0;
+}
+
+.breed_fact_box {
+    margin-top: 10px;
+    padding: 10px 14px;
+    background-color: #182428;
+    border-radius: 5px;
+}
+
+.breed_fact_box p {
+    margin: 6px 0 0 0;
+}
+
+.breed_disclaimer {
+    margin-top: 14px;
+    padding: 10px 14px;
+    background-color: rgba(24, 36, 40, 0.72);
+    border-left: 3px solid #7bb9ad;
+    border-radius: 5px;
+    font-size: 12px;
+    font-style: italic;
+    line-height: 1.5;
+    color: #9ab0ab;
+}
+
+.confidence_notice {
+    margin-top: 16px;
+    padding: 12px 16px;
+    background-color: rgba(38, 34, 20, 0.65);
+    border: 1px solid #5c502b;
+    border-left: 3px solid #e0b84c;
+    border-radius: 5px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #d6cfc0;
+}
+
+.confidence_notice p {
+    margin: 0;
+}
+
+.confidence_notice strong {
+    color: #f3d67d;
+}
