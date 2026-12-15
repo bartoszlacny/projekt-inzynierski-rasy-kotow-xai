@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pl">
 <head>
@@ -31,23 +32,26 @@
 
 <main>
   <section class="main_page">
-  <h1>Instrukcja obsługi</h1>
+    <h1>Instrukcja obsługi</h1>
   </section>
 
   <section class="step">
     <h2>1. Przygotowanie zdjęcia</h2>
     <p>
-      Przygotuj zdjęcie przedstawiające kota. Dla uzyskania lepszego wyniku kot powinien być dobrze widoczny, a zdjęcia powinno być ostre i odpowiednio oświetlone.
+      Przygotuj zdjęcie przedstawiające kota. Dla uzyskania lepszego wyniku kot powinien być dobrze widoczny, a zdjęcie ostre i odpowiednio oświetlone.
     </p>
   </section>
 
-    <section class="step">
+  <section class="step">
     <h2>2. Przesłanie zdjęcia</h2>
     <p>
       Przejdź do zakładki "<a href="rozpoznawanie.html">Rozpoznawanie ze zdjęcia</a>". Wybierz zdjęcie z urządzenia, a następnie uruchom proces rozpoznawania.
     </p>
     <p>
-    Aby uzyskać jak najlepsze wyniki rozpoznawania, zaleca się, aby zdjęcie:
+      Aplikacja obsługuje formaty JPG, PNG, WEBP i BMP. Maksymalny rozmiar przesyłanego pliku wynosi 10 MB.
+    </p>
+    <p>
+      Aby uzyskać jak najlepsze wyniki rozpoznawania, zaleca się, aby zdjęcie:
     </p>
 
     <ul>
@@ -60,36 +64,76 @@
     </ul>
   </section>
 
-    <section class="step">
+  <section class="step">
     <h2>3. Weryfikacja zdjęcia przed rozpoznawaniem</h2>
     <p>
-    Przed przekazaniem zdjęcia do modelu rozpoznającego rasę system sprawdza, czy przedstawia ono kota oraz czy jego jakość pozwala na przeprowadzenie analizy. Jeśli zdjęcie nie spełnia tych warunków, proces rozpoznawania zostaje przerwany, a użytkownik otrzymuje odpowiedni komunikat.
+      Przed przekazaniem zdjęcia do modelu rozpoznającego rasę system sprawdza format, rozmiar i rozdzielczość pliku, a następnie weryfikuje za pomocą osobnego modelu, czy zdjęcie przedstawia kota.
+      Jeśli plik nie spełnia wymagań lub detektor nie wykryje kota, proces rozpoznawania zostaje przerwany, a użytkownik otrzymuje odpowiedni komunikat.
     </p>
-
   </section>
 
-    <section class="step">
+  <section class="step">
     <h2>4. Odczytanie wyników</h2>
     <p>
-      Po zakończeniu analizy aplikacja wyświetli trzy najbardziej prawdopodobne rasy kota oraz prawdopodobieństwo przynależności do poszczególnych ras.
+      Po zakończeniu analizy aplikacja wyświetli trzy najbardziej prawdopodobne rasy kota oraz wartości prawdopodobieństwa przypisane do poszczególnych wyników.
+      Pierwsza pozycja oznacza rasę wskazaną przez model jako najbardziej prawdopodobną.
     </p>
-    </section>
+  </section>
 
-    <section class="step">
-    <h2>5. Interpretacja mapy Grad-CAM</h2>
+  <section class="step">
+    <h2>5. Ciekawostka dotycząca rozpoznanej rasy</h2>
     <p>
-      Mapa Grad-CAM przedstawia obszary zdjęcia, które miały największy wpływ na przewidywanie modelu. Dzięki temu można lepiej zrozumieć, na jakie fragmenty obrazu zwrócił uwagę system podczas rozpoznawania.
+      Przy wyniku klasyfikacji wyświetlana jest również ciekawostka dotycząca najwyżej sklasyfikowanej rasy.
+      Informacja jest wybierana z przygotowanego zbioru danych i może być inna przy kolejnych rozpoznaniach tej samej rasy.
     </p>
+  </section>
 
-    </section>
-
-    <section class="step">
-    <h2>6. Interpretacja wyjaśnienia LIME</h2>
+  <section class="step">
+    <h2>6. Ostrzeżenie o niejednoznacznym wyniku</h2>
     <p>
-      Wyjaśnienie LIME wskazuje cechy obrazu, które miały największy wpływ na przewidywanie modelu. Dzięki temu można lepiej zrozumieć, które fragmenty zdjęcia przemawiały za rozpoznaniem danej rasy kota.
+      Jeśli wynik klasyfikacji może być niejednoznaczny, aplikacja wyświetli dodatkowe ostrzeżenie.
+      Jest ono prezentowane, gdy różnica między dwoma najwyższymi wynikami jest mniejsza niż 12 punktów procentowych lub prawdopodobieństwo pierwszej rasy jest niższe niż 55%.
     </p>
+    <p>
+      Komunikat może wskazywać niską pewność pierwszego wyniku, niewielką różnicę między dwoma najwyżej sklasyfikowanymi rasami lub oba te problemy jednocześnie.
+      Zawiera również wskazówki dotyczące poprawy jakości zdjęcia, np. zapewnienia lepszego oświetlenia i uniknięcia przeszkód zasłaniających kota.
+    </p>
+    <p>
+      Ostrzeżenie informuje o potencjalnej niejednoznaczności predykcji, ale nie oznacza automatycznie, że wynik klasyfikacji jest błędny.
+    </p>
+  </section>
 
-    </section>
+  <section class="step">
+    <h2>7. Interpretacja mapy Grad-CAM</h2>
+    <p>
+      Mapa Grad-CAM przedstawia obszary zdjęcia, które miały największy wpływ na przewidywanie modelu.
+      Dzięki temu można lepiej zrozumieć, na jakie fragmenty obrazu zwrócił uwagę system podczas rozpoznawania.
+    </p>
+  </section>
+
+  <section class="step">
+    <h2>8. Interpretacja wyjaśnienia LIME</h2>
+    <p>
+      Wyjaśnienie LIME wskazuje fragmenty obrazu, które miały największy wpływ na przewidywanie modelu.
+      Wyróżnione obszary pomagają zrozumieć, które części zdjęcia przemawiały za rozpoznaniem danej rasy kota.
+    </p>
+  </section>
+
+  <section class="step">
+    <h2>9. Pobieranie wyników</h2>
+    <p>
+      Po zakończeniu rozpoznawania w sekcji „Pobierz wyniki” dostępne są trzy przyciski umożliwiające zapisanie rezultatów na urządzeniu:
+    </p>
+    <ul>
+        <li><strong>Grad-CAM</strong> – pobiera samą wizualizację Grad-CAM w formacie PNG.</li>
+        <li><strong>LIME</strong> – pobiera samą wizualizację LIME w formacie PNG.</li>
+        <li><strong>Wynik + Grad-CAM + LIME</strong> – pobiera zbiorczy obraz PNG zawierający trzy najbardziej prawdopodobne rasy wraz z wartościami prawdopodobieństwa oraz oryginalne zdjęcie i obie wizualizacje XAI.</li>
+    </ul>
+    <p>
+      Pliki są przygotowywane bezpośrednio w przeglądarce, dlatego ich pobieranie nie wymaga ponownego przeprowadzania analizy zdjęcia.
+    </p>
+  </section>
+
 </main>
 
 <footer>

@@ -2,3 +2,4 @@
 models/*.keras
 __pycache__/
 trening_modelu_walidujacego_kota/
+.idea/

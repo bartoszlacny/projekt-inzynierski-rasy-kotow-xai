@@ -55,41 +55,70 @@
                     desc_box.appendChild(sim_p);
                 }
 
-                if (Array.isArray(breed_data.facts) && breed_data.facts.length > 0) {
-                    const facts_wrap = document.createElement("div");
-                    facts_wrap.className = "breed_facts_block";
-                    facts_wrap.innerHTML = "<h3>Ciekawostki</h3>";
+                if ((Array.isArray(breed_data.facts) && breed_data.facts.length > 0) ||
+                    (Array.isArray(breed_data.sources) && breed_data.sources.length > 0)) {
 
-                    const ul = document.createElement("ul");
-                    ul.className = "breed_facts_list";
-                    breed_data.facts.forEach(function (fact) {
-                        const li = document.createElement("li");
-                        li.textContent = fact;
-                        ul.appendChild(li);
+                    const more_btn = document.createElement("button");
+                    more_btn.className = "breed_more";
+                    more_btn.textContent = "Szczegóły";
+
+                    const dialog = document.createElement("dialog");
+                    dialog.className = "breed_dialog";
+
+                    const title = document.createElement("h2");
+                    title.textContent = card.querySelector(".breed_desc h2").textContent;
+                    dialog.appendChild(title);
+
+                    if (Array.isArray(breed_data.facts) && breed_data.facts.length > 0) {
+                        const facts_title = document.createElement("h3");
+                        facts_title.textContent = "Ciekawostki";
+                        dialog.appendChild(facts_title);
+
+                        const ul = document.createElement("ul");
+                        ul.className = "breed_facts_list";
+                        breed_data.facts.forEach(function (fact) {
+                            const li = document.createElement("li");
+                            li.textContent = fact;
+                            ul.appendChild(li);
+                        });
+                        dialog.appendChild(ul);
+                    }
+
+                    if (Array.isArray(breed_data.sources) && breed_data.sources.length > 0) {
+                        const src_title = document.createElement("h3");
+                        src_title.textContent = "Źródła";
+                        dialog.appendChild(src_title);
+
+                        const src_ul = document.createElement("ul");
+                        src_ul.className = "breed_sources_list";
+                        breed_data.sources.forEach(function (src) {
+                            const li = document.createElement("li");
+                            const a = document.createElement("a");
+                            a.href = src.url;
+                            a.textContent = src.title || src.url;
+                            a.target = "_blank";
+                            a.rel = "noopener noreferrer";
+                            li.appendChild(a);
+                            src_ul.appendChild(li);
+                        });
+                        dialog.appendChild(src_ul);
+                    }
+
+                    const close_btn = document.createElement("button");
+                    close_btn.className = "breed_close";
+                    close_btn.textContent = "Zamknij";
+                    close_btn.addEventListener("click", function () {
+                        dialog.close();
                     });
-                    facts_wrap.appendChild(ul);
-                    desc_box.appendChild(facts_wrap);
-                }
+                    dialog.appendChild(close_btn);
 
-                if (Array.isArray(breed_data.sources) && breed_data.sources.length > 0) {
-                    const sources_wrap = document.createElement("div");
-                    sources_wrap.className = "breed_sources_block";
-                    sources_wrap.innerHTML = "<h3>Źródła</h3>";
-
-                    const src_ul = document.createElement("ul");
-                    src_ul.className = "breed_sources_list";
-                    breed_data.sources.forEach(function (src) {
-                        const li = document.createElement("li");
-                        const a = document.createElement("a");
-                        a.href = src.url;
-                        a.textContent = src.title || src.url;
-                        a.target = "_blank";
-                        a.rel = "noopener noreferrer";
-                        li.appendChild(a);
-                        src_ul.appendChild(li);
+                    more_btn.addEventListener("click", function () {
+                        dialog.showModal();
+                        dialog.scrollTop = 0;
                     });
-                    sources_wrap.appendChild(src_ul);
-                    desc_box.appendChild(sources_wrap);
+
+                    desc_box.appendChild(more_btn);
+                    desc_box.appendChild(dialog);
                 }
             });
         })
