@@ -1,4 +1,3 @@
-
 .breed_recognition{
     text-align: center;
     padding: 0 0 25px 0;
@@ -225,4 +224,8 @@
 
 .confidence_notice strong {
     color: #f3d67d;
+}
+
+.upload_box.hidden + .upload_notice {
+    display: none;
 }
