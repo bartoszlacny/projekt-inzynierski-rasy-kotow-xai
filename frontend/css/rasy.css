@@ -1,6 +1,5 @@
-
 .main_breeds {
-    max-width: 1200px;
+    max-width: 1350px;
 }
 
 .breed_text {
@@ -28,6 +27,8 @@
 }
 
 .breed {
+    display: flex;
+    flex-direction: column;
     background-color: #182428;
     border: 1px solid #354448;
     border-radius: 10px;
@@ -36,8 +37,8 @@
 }
 
 .breed:hover {
-  transform: translateY(-4px);
-  border-color: #7bb9ad;
+    transform: translateY(-4px);
+    border-color: #7bb9ad;
 }
 
 .breed img {
@@ -45,10 +46,14 @@
     aspect-ratio: 4 / 3;
     object-fit: cover;
     display: block;
+    flex-shrink: 0;
 }
 
 .breed_desc {
+    flex: 1;
     padding: 20px;
+    display: flex;
+    flex-direction: column;
 }
 
 .breed_desc h2 {
@@ -64,7 +69,7 @@
 
 .footer_sources {
     padding: 0 20px 10px;
-    font-size: 12px;
+    font-size: 13px;
 }
 
 .footer_sources a {
@@ -111,32 +116,59 @@
     color: #ccd9d6;
 }
 
-.breed_similar {
-    margin-top: 10px !important;
+.breed_desc .breed_similar {
+    margin-top: 10px;
+    margin-bottom: 14px;
     font-size: 14px;
-    color: #ccd9d6 !important;
+    color: #ccd9d6;
 }
 
-.breed_facts_block,
-.breed_sources_block {
-    margin-top: 14px;
-    padding-top: 12px;
-    border-top: 1px solid #2b3a3e;
-}
-
-.breed_facts_block h3,
-.breed_sources_block h3 {
-    font-size: 15px;
-    margin: 0 0 8px;
+.breed_more {
+    margin-top: auto;
+    padding: 8px 14px;
+    background: none;
+    border: 1px solid #7bb9ad;
+    border-radius: 6px;
     color: #7bb9ad;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.breed_more:hover {
+    background-color: #7bb9ad;
+    color: #182428;
+}
+
+.breed_dialog {
+    max-width: 600px;
+    width: 90%;
+    background-color: #182428;
+    color: #ccd9d6;
+    border: 1px solid #354448;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.breed_dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.breed_dialog h2 {
+    margin: 0 0 16px;
+}
+
+.breed_dialog h3 {
+    font-size: 16px;
+    color: #7bb9ad;
+    margin: 20px 0 8px;
 }
 
 .breed_facts_list,
 .breed_sources_list {
     margin: 0;
     padding-left: 18px;
-    font-size: 13px;
-    line-height: 1.5;
+    font-size: 14px;
+    line-height: 1.6;
     color: #aabbb7;
 }
 
@@ -148,4 +180,14 @@
 .breed_sources_list a {
     color: #7bb9ad;
     word-break: break-word;
+}
+
+.breed_close {
+    margin-top: 20px;
+    padding: 8px 14px;
+    background-color: #7bb9ad;
+    border: none;
+    border-radius: 6px;
+    color: #182428;
+    cursor: pointer;
 }
