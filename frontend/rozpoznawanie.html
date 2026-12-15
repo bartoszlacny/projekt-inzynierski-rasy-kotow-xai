@@ -40,8 +40,14 @@
     <input type="file" id="file" accept=".jpg, .jpeg, .png, .webp, .bmp" class="hidden">
     <p id="filename_text">Nie wybrano pliku</p>
     <img id="preview" class="hidden" alt="Podgląd wgranego zdjęcia">
-    <button class="recognize_button" id="recognize_button" disabled>Rozpoznaj</button> 
+    <button class="recognize_button" id="recognize_button" disabled>Rozpoznaj</button>
   </section>
+
+  <div class="confidence_notice upload_notice">
+    <p>
+      <strong>Uwaga:</strong> wynik jest przewidywaniem modelu i może być niepewny. Model rozpoznaje 20 ras kotów, dlatego przy kocie innej rasy, mieszańcu lub niewyraźnym zdjęciu wynik może być niejednoznaczny albo błędny. Dla najlepszego efektu wgraj wyraźne zdjęcie w dobrym świetle, bez przeszkód zasłaniających sylwetkę lub pyszczek. Po rozpoznaniu zobaczysz procentową pewność dla każdej z trzech najbardziej prawdopodobnych ras.
+    </p>
+  </div>
 
   <p id="error" class="hidden"></p>
 
