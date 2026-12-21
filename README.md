@@ -98,7 +98,7 @@ Wszystkie strony mają wspólny nagłówek z menu (na wąskich ekranach rozwijan
 |---|---|---|
 | Strona główna | `index.html` | Wprowadzenie do aplikacji i przejście do każdej z pozostałych podstron. |
 | Instrukcja obsługi | `instrukcja.html` | Opis aplikacji i sposobu korzystania z niej krok po kroku. |
-| Dostępne rasy | `rasy.html` | Lista 20 ras rozpoznawanych przez aplikację, każda z przykładowym zdjęciem, krótkim opisem oraz możliwością wyświetlenia szczegółów w postaci ciekawostek. |
+| Dostępne rasy | `rasy.html` | Katalog 20 ras rozpoznawanych przez aplikację. Każda rasa ma przykładowe zdjęcie, krótki opis i informacje o podobnych rasach. Można również wyświetlić szczegóły zawierające ciekawostki oraz źródła informacji. |
 | Rozpoznawanie ze zdjęcia | `rozpoznawanie.html` | Główna funkcja aplikacji: wybór zdjęcia, podgląd, wynik top-3, ciekawostka dotycząca najwyżej sklasyfikowanej rasy, ostrzeżenia o niejednoznaczności klasyfikacji, wyjaśnienia XAI (Grad-CAM, LIME) i pobieranie wyników. |
 
 ## Obsługiwane rasy
@@ -129,7 +129,7 @@ Wszystkie strony mają wspólny nagłówek z menu (na wąskich ekranach rozwijan
 - Python 3.12 (dokładnie ta wersja; nowsze, np. 3.13 i 3.14, mogą nie być obsługiwane przez TensorFlow). W Ubuntu 24.04 jest domyślnie.
 - System: Linux (testowane na Ubuntu 24.04). Na Windows 10 (22H2) i 11 aplikację uruchamia się w WSL2, patrz „Instalacja”. Natywne uruchomienie w PowerShellu nie jest obsługiwane.
 - GPU jest opcjonalne. Projekt był rozwijany na NVIDIA GeForce RTX 2060 (6 GB VRAM) z TensorFlow w WSL2, ale działa też na samym CPU, tylko wolniej (szczególnie LIME, który wykonuje wiele predykcji).
-- Około 20 GB wolnego miejsca na zależności i modele
+- Około 20 GB wolnego miejsca na zależności i modele.
 
 ## Instalacja
 
@@ -197,7 +197,7 @@ Pliki `class_names.json` i `polish_names.json` są w repozytorium (folder `model
 | `class_names.json` | lista 20 ras w kolejności wyjść modelu | w repozytorium |
 | `polish_names.json` | polskie nazwy ras wyświetlane w aplikacji (klucz: nazwa z `class_names.json`) | w repozytorium |
 
-Z głównego folderu projektu:
+Modele można również pobrać bezpośrednio z terminala Ubuntu za pomocą poniższych poleceń. Wykonaj je z głównego folderu projektu:
 
 ```bash
 wget -P models https://github.com/bartoszlacny/projekt-inzynierski-rasy-kotow-xai/releases/download/v1.0/cat_detector.keras
@@ -239,7 +239,7 @@ uvicorn backend.main:app
 1. Otwórz stronę „Rozpoznawanie ze zdjęcia” z menu.
 2. Kliknij „Wybierz zdjęcie” i wskaż plik (JPG, PNG, WEBP lub BMP, do 10 MB). Pojawi się podgląd.
 3. Kliknij „Rozpoznaj”. Przycisk zmieni się na „Rozpoznaję...” na czas analizy.
-4. W sekcji „Wynik” zobaczysz trzy najbardziej prawdopodobne rasy wraz z paskami procentowymi. Przy wyniku klasyfikacji wyświetlana jest również ciekawostka dotycząca najwyżej sklasyfikowanej rasy.
+4. W sekcji „Wynik” zobaczysz trzy najbardziej prawdopodobne rasy wraz z paskami procentowymi. Dodatkowo wyświetlana jest ciekawostka dotycząca rasy sklasyfikowanej na pierwszym miejscu.
 5. Jeśli wynik klasyfikacji jest niejednoznaczny, aplikacja wyświetli dodatkowe ostrzeżenie. Informuje ono o niewielkiej różnicy między dwoma najbardziej prawdopodobnymi wynikami lub niskiej pewności pierwszego wyniku. Ostrzeżenie zawiera również wskazówki dotyczące poprawy jakości przesłanego zdjęcia.
 6. W sekcji „Dlaczego ten wynik?” przełączaj się między Grad-CAM i LIME. Obok widać oryginalne zdjęcie i obraz wyjaśnienia.
 7. W sekcji „Pobierz wyniki” wybierz, co zapisać (patrz niżej).
@@ -265,48 +265,54 @@ Pliki są generowane w przeglądarce na podstawie odpowiedzi serwera, więc pobi
 ![Strona główna aplikacji](docs/images/strona_glowna.png)
 
 #### 2. Podgląd obsługiwanych ras
-Strona prezentująca 20 ras kotów obsługiwanych przez model, wraz z ich zdjęciami i krótkimi opisami.
+Strona prezentująca 20 ras kotów obsługiwanych przez model. Każda rasa posiada przykładowe zdjęcie, krótki opis oraz informacje o podobnych rasach.
 
 ![Podgląd obsługiwanych ras](docs/images/podglad_ras.png)
 
-#### 3. Przesyłanie zdjęcia do rozpoznania
+#### 3. Szczegóły wybranej rasy
+
+Po kliknięciu przycisku „Szczegóły” wyświetlane są dodatkowe informacje o rasie, w tym ciekawostki i źródła, z których pochodzą przedstawione informacje.
+
+![Szczegóły wybranej rasy](docs/images/szczegoly_rasy.png)
+
+#### 4. Przesyłanie zdjęcia do rozpoznania
 Użytkownik może wybrać zdjęcie kota bezpośrednio na podstronie „Rozpoznawanie ze zdjęcia”.
 
 ![Wybór zdjęcia na podstronie rozpoznawania](docs/images/wybor_zdjecia.png)
 
-#### 4. Rozpoznawanie rasy kota
+#### 5. Rozpoznawanie rasy kota
 Po przesłaniu zdjęcia przedstawiającego kota aplikacja wyświetla trzy najbardziej prawdopodobne rasy wraz z przypisanymi im wartościami prawdopodobieństwa.
 
 ![Wynik rozpoznawania](docs/images/wynik_rozpoznawania.png)
 
-#### 5. Ciekawostka dotycząca rozpoznanej rasy
+#### 6. Ciekawostka dotycząca rozpoznanej rasy
 
 Przy wyniku klasyfikacji wyświetlana jest ciekawostka dotycząca najwyżej sklasyfikowanej rasy.
 
 ![Ciekawostka dotycząca rozpoznanej rasy](docs/images/ciekawostka_rasy.png)
 
-#### 6. Ostrzeżenie o niejednoznacznym wyniku
+#### 7. Ostrzeżenie o niejednoznacznym wyniku
 
 Jeżeli prawdopodobieństwo pierwszej rasy jest niższe niż 55% lub różnica między dwoma najwyższymi wynikami jest mniejsza niż 12 punktów procentowych, aplikacja wyświetla ostrzeżenie informujące o potencjalnej niejednoznaczności klasyfikacji oraz wskazówki dotyczące poprawy jakości zdjęcia.
 
 ![Ostrzeżenie o niejednoznacznym wyniku](docs/images/ostrzezenie_wyniku.png)
 
-#### 7. Wyjaśnienie wyniku – Grad-CAM
+#### 8. Wyjaśnienie wyniku – Grad-CAM
 Grad-CAM przedstawia mapę cieplną wskazującą obszary zdjęcia, które miały największy wpływ na przewidywanie modelu.
 
 ![Wynik Grad-CAM](docs/images/grad_cam.png)
 
-#### 8. Wyjaśnienie wyniku – LIME
+#### 9. Wyjaśnienie wyniku – LIME
 LIME wyróżnia fragmenty obrazu, które miały pozytywny wpływ na przewidywanie wybranej przez model klasy.
 
 ![Wynik LIME](docs/images/lime.png)
 
-#### 9. Pobieranie wyników
+#### 10. Pobieranie wyników
 Pod wyjaśnieniami dostępne są trzy przyciski pobierania: sam Grad-CAM, sam LIME oraz zestawienie z wynikiem klasyfikacji.
 
 ![Pobieranie wyników](docs/images/pobieranie_wynikow.png)
 
-#### 10. Zdjęcie nieprzedstawiające kota
+#### 11. Zdjęcie nieprzedstawiające kota
 Jeżeli przesłane zdjęcie nie przedstawia kota, aplikacja odrzuca je na etapie weryfikacji i wyświetla odpowiedni komunikat. Rozpoznawanie rasy nie jest wtedy wykonywane.
 
 ![Komunikat o braku kota na zdjęciu](docs/images/brak_kota.png)
@@ -352,7 +358,7 @@ Pobieranie wyników nie korzysta z osobnego endpointu: obrazy `gradcam` i `lime`
 
 ### `GET /api/breeds-info`
 
-Endpoint zwraca dane o obsługiwanych rasach zapisane w pliku `models/breeds_info.json`. Frontend wykorzystuje je do wyświetlania ciekawostek i dodatkowych informacji o rasach.
+Endpoint zwraca dane o obsługiwanych rasach zapisane w pliku `models/breeds_info.json`. Frontend wykorzystuje je do wyświetlania krótkich opisów, informacji o podobnych rasach oraz szczegółów zawierających ciekawostki i źródła. Dane te są wykorzystywane zarówno w katalogu ras, jak i przy prezentacji wyniku klasyfikacji.
 
 Żądanie:
 
